@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OMGuard camera",
+        "description": "Connect to your OMGuard HD / JSW camera in the local network. The password is the device security code (view password).",
+        "data": {
+          "host": "Camera IP address",
+          "password": "Security code (view password)",
+          "stream_port": "Local loopback port for the live stream",
+          "poll_interval": "Polling interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect. Check IP and security code. The camera also refuses sessions briefly after a reboot — try again in a minute."
+    },
+    "abort": {
+      "already_configured": "This camera is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OMGuard options",
+        "data": {
+          "poll_interval": "Polling interval (seconds)",
+          "stream_port": "Local loopback port for the live stream"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[co]
+
+# recordings / test output
+*.h264
+*.mp4
+*.wav
+events/
+
+# environments
+.venv/
+venv/
+
+# editors / OS
+.DS_Store
+Thumbs.db

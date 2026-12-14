@@ -1,0 +1,13 @@
+{
+  "domain": "omguard",
+  "name": "OMGuard OS",
+  "after_dependencies": ["stream"],
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/T1bolus/omguard-os",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "single_config_entry": false,
+  "version": "1.0.0"
+}

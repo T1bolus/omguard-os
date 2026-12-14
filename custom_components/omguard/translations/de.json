@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OMGuard-Kamera",
+        "description": "Verbinde dich mit deiner OMGuard-HD-/JSW-Kamera im lokalen Netzwerk. Das Passwort ist der Sicherheitscode (Gerätecode) der Kamera.",
+        "data": {
+          "host": "IP-Adresse der Kamera",
+          "password": "Sicherheitscode (Gerätecode)",
+          "stream_port": "Lokaler Loopback-Port für den Live-Stream",
+          "poll_interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe IP und Sicherheitscode. Nach einem Neustart lehnt die Kamera Sessions kurzzeitig ab — warte eine Minute und versuche es erneut."
+    },
+    "abort": {
+      "already_configured": "Diese Kamera ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OMGuard-Optionen",
+        "data": {
+          "poll_interval": "Aktualisierungsintervall (Sekunden)",
+          "stream_port": "Lokaler Loopback-Port für den Live-Stream"
+        }
+      }
+    }
+  }
+}
